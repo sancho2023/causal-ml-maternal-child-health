@@ -282,7 +282,7 @@ XXXXX
 
 ## License
 
-Code is released under the MIT License (see `LICENSE`). The simulated data and figures may be reused with attribution.
+Code is released under the XXX License (see `LICENSE`). The simulated data and figures may be reused with attribution.
 
 ## Contact
 
