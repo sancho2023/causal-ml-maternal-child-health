@@ -278,7 +278,7 @@ The data are simulated and were designed for teaching. The parameters do not rep
 
 If you use this material, please cite the book chapter and this repository:
 
-> Xavier SP. Causality and machine learning in maternal and child health: code and data for Chapter 6 [software]. GitHub; 2026. Available from: https://github.com/sancho2023/causal-ml-maternal-child-health
+XXXXX
 
 ## License
 
