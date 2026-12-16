@@ -1,0 +1,7 @@
+method,rd_pp,rd_lo,rd_hi,rr,rr_lo,rr_hi
+Unadjusted,22.0,19.7,24.4,2.61,,
+Logistic regression + standardization,13.0,10.9,15.3,1.90,,
+AIPW with machine learning (ranger),11.1,8.0,14.1,1.75,1.54,1.98
+Adjusting for gestational age (mediator),7.0,5.1,9.1,1.46,,
+TMLE with Super Learner,12.5,11.3,13.7,1.85,1.75,1.96
+True effect (known from the simulation),12.1,,,1.85,,
